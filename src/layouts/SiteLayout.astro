@@ -1,5 +1,18 @@
 ---
+import '../styles/vendor/bootstrap.min.css';
+import '../styles/vendor/animate.css';
+import '../styles/vendor/lenis.css';
+import '../styles/theme.css';
+import '../styles/fonts.css';
 import '../styles/global.css';
+import bootstrapUrl from '../vendor/bootstrap.min.js?url';
+import swiperUrl from '../vendor/swiper.min.js?url';
+import swiperCss from '../styles/vendor/swiper.min.css?url';
+import wowUrl from '../vendor/wow.min.js?url';
+import lenisUrl from '../vendor/lenis.min.js?url';
+import lottieUrl from '../vendor/lottie.min.js?url';
+import { getImage } from 'astro:assets';
+import { sourceImage } from '../lib/images';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieConsent from '../components/CookieConsent.astro';
@@ -14,10 +27,24 @@ interface Props {
 const { route } = Astro.props;
 const config = localeConfig[route.locale];
 const canonical = new URL(route.path, SITE_URL).toString();
-const ogImage = new URL('/wp-content/uploads/2026/01/presentation-1.webp', SITE_URL).toString();
+const socialImage = await getImage({ src: sourceImage('/wp-content/uploads/2026/01/presentation-1.webp'), width: 1200, format: 'webp' });
+const ogImage = new URL(socialImage.src, SITE_URL).toString();
+const pages = import.meta.glob<string>('../content/wp-pages/*.html', { query: '?raw', import: 'default', eager: true });
+const content = pages[`../content/wp-pages/${route.contentFile}`] ?? '';
+const hasSlider = content.includes('swiper') || content.includes('<!--LISTINGS-->');
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
+    {
+      '@type': 'RealEstateAgent',
+      '@id': `${SITE_URL}/#agency`,
+      name: 'Vivus Inmobiliaria',
+      url: SITE_URL,
+      telephone: '+34 604 812 244',
+      email: 'info@vivusinmobiliaria.com',
+      address: { '@type': 'PostalAddress', streetAddress: 'Avda. Camp de Morvedre, 157', addressLocality: 'Puerto de Sagunto', postalCode: '46520', addressRegion: 'Valencia', addressCountry: 'ES' },
+      areaServed: ['Valencia', 'Castellón'],
+    },
     {
       '@type': 'WebPage',
       '@id': canonical,
@@ -31,7 +58,8 @@ const schema = {
       '@id': `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
       name: 'Vivus',
-      description: 'Inmobiliaria',
+      description: route.description,
+      publisher: { '@id': `${SITE_URL}/#agency` },
       alternateName: 'Vivus Inmobiliaria',
       inLanguage: config.htmlLang,
     },
@@ -66,16 +94,7 @@ const schema = {
     <meta name="twitter:image" content={ogImage} />
     <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/assets/css/libs/bootstrap.min.css" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/assets/css/libs/font-awesome.min.css" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/assets/css/libs/swiper.min.css" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/assets/css/libs/animate.css" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/assets/css/libs/lenis.css" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/assets/css/fonts.css" />
-    <link rel="stylesheet" href="/wp-content/themes/vivus/style.css" />
+    {hasSlider && <link rel="stylesheet" href={swiperCss} />}
 
     <link rel="icon" type="image/png" sizes="16x16" href="/wp-content/themes/vivus/assets/favicon/favicon-16x16.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/wp-content/themes/vivus/assets/favicon/favicon-32x32.png" />
@@ -114,14 +133,11 @@ const schema = {
     <Footer route={route} />
     <CookieConsent locale={route.locale} />
 
-    <script is:inline src="/wp-content/themes/vivus/assets/js/libs/jquery.min.js"></script>
-    <script is:inline src="/wp-content/themes/vivus/assets/js/libs/bootstrap.min.js"></script>
-    <script is:inline src="/wp-content/themes/vivus/assets/js/libs/swiper.min.js"></script>
-    <script is:inline src="/wp-content/themes/vivus/assets/js/libs/wow.min.js"></script>
-    <script is:inline src="/wp-content/themes/vivus/assets/js/libs/lenis.min.js"></script>
-    <script is:inline src="/wp-content/themes/vivus/assets/js/scripts.js"></script>
-    {route.group === 'landing' && (
-      <script is:inline src="/wp-content/themes/vivus/assets/js/libs/lottie.min.js"></script>
-    )}
+    <script is:inline defer src={bootstrapUrl}></script>
+    {hasSlider && <script is:inline defer src={swiperUrl}></script>}
+    <script is:inline defer src={wowUrl}></script>
+    <script is:inline defer src={lenisUrl}></script>
+    <script>import '../scripts/site.js';</script>
+    {route.group === 'landing' && <script is:inline defer src={lottieUrl}></script>}
   </body>
 </html>

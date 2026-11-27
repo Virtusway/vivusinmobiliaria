@@ -87,8 +87,7 @@ def main():
     source.add_argument("--live", action="store_true", help="Fetch fresh source pages")
     source.add_argument("--cached", action="store_true", help="Compare with the last fetched source pages")
     args = parser.parse_args()
-    route_source = (ROOT / "src/data/routes.ts").read_text()
-    routes = json.loads(re.search(r"export const migratedRoutes = (\[[\s\S]*?\]) as const", route_source)[1])
+    routes = json.loads((ROOT / "src/data/routes.json").read_text())
     CACHE.mkdir(exist_ok=True)
     problems = []
     differences = []
@@ -116,6 +115,28 @@ def main():
         for form in pages[route["path"]].forms:
             if form.get("method", "").upper() != "POST" or form.get("action") != "/api/contact/" or "data-contact-form" not in form or form.get("data-locale") != route["locale"]:
                 problems.append(f"Invalid migrated form: {route['path']} {form.get('id')}")
+        if 'fonts.googleapis.com' in html or 'fonts.gstatic.com' in html or 'jquery.min.js' in html or 'font-awesome.min.css' in html:
+            problems.append(f"Removed global dependency returned: {route['path']}")
+        if route["group"] == "front":
+            listings = json.loads((ROOT / "src/data/listings.json").read_text())
+            expected = {listing["href"] for listing in listings}
+            actual = {link for link in pages[route["path"]].main_links if "idealista.com/inmueble/" in link}
+            if actual != expected:
+                problems.append(f"Homepage inventory differs from shared listings: {route['path']}")
+            gallery = re.search(r'<section class="section gallery">([\s\S]*?)</section>', html)
+            if not gallery:
+                problems.append(f"Missing listing gallery: {route['path']}")
+            else:
+                images = re.findall(r'<img\b[^>]*>', gallery[1])
+                if len(images) != len(listings):
+                    problems.append(f"Listing image count differs: {route['path']}")
+                for image in images:
+                    if 'src="/_astro/' not in image or '.webp' not in image or 'srcset=' not in image or 'sizes="(min-width: 992px) 33vw, 100vw"' not in image:
+                        problems.append(f"Listing bypasses responsive Astro image pipeline: {route['path']}")
+                    if any(int(width) > 1280 for width in re.findall(r" (\d+)w", image)):
+                        problems.append(f"Oversized listing candidate: {route['path']}")
+        if route["group"] == "landing" and re.search(r'<title>Landing', html):
+            problems.append(f"Placeholder landing title: {route['path']}")
         if "admin-ajax.php" in html or "contactForm('" in html:
             problems.append(f"WordPress form handler remains: {route['path']}")
 

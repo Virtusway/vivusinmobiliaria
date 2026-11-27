@@ -14,9 +14,11 @@ function readField(form: FormData, name: string) {
 export async function handleContactRequest({
   request,
   sendMail,
+  saveFailure,
 }: {
   request: Request;
   sendMail: (email: ContactEmail) => Promise<void>;
+  saveFailure: (failure: FailedDelivery) => Promise<void>;
 }): Promise<Response> {
   let form: FormData;
   try {
@@ -111,19 +113,68 @@ export async function handleContactRequest({
     `Mensaje:\n${message}`,
   ].join('\n');
 
+  const delivery = {
+    replyTo: email,
+    subject: `[Vivus] ${subject || (variant === 'rrhhForm' ? 'Nuevo contacto de emprendedores' : 'Nuevo contacto web')}`,
+    text,
+  };
   try {
-    await sendMail({
-      replyTo: email,
-      subject: `[Vivus] ${subject || (variant === 'rrhhForm' ? 'Nuevo contacto de emprendedores' : 'Nuevo contacto web')}`,
-      text,
-    });
+    await sendMail(delivery);
     return respond(copy.success, 200);
   } catch (error) {
-    // Do not log submitted personal data or SMTP credentials.
-    console.error('Contact email delivery failed.', {
-      form: formName,
-      error: error instanceof Error ? error.name : 'UnknownError',
-    });
-    return respond(copy.failed, 500);
+    const id = crypto.randomUUID();
+    const diagnostic = deliveryDiagnostic(error);
+    let saved = false;
+    try {
+      await saveFailure({ id, createdAt: new Date().toISOString(), email: delivery, diagnostic });
+      saved = true;
+    } catch (storageError) {
+      console.error(
+        JSON.stringify({
+          event: 'contact.failure_storage_failed',
+          id,
+          ...deliveryDiagnostic(storageError),
+        }),
+      );
+    }
+    // Only allowlisted transport fields go to logs; never SMTP messages, recipients or credentials.
+    console.error(
+      JSON.stringify({
+        event: 'contact.delivery_failed',
+        id,
+        form: formName,
+        saved,
+        ...diagnostic,
+      }),
+    );
+    const response = respond(`${copy.failed} ${copy.reference}: ${id}`, 500);
+    response.headers.set('X-Contact-Reference', id);
+    return response;
   }
+}
+
+export type FailedDelivery = {
+  id: string;
+  createdAt: string;
+  email: ContactEmail;
+  diagnostic: ReturnType<typeof deliveryDiagnostic>;
+};
+
+export function deliveryDiagnostic(error: unknown) {
+  const code =
+    error &&
+    typeof error === 'object' &&
+    'code' in error &&
+    typeof error.code === 'string' &&
+    /^[A-Z0-9_]{1,40}$/.test(error.code)
+      ? error.code
+      : 'UNKNOWN';
+  const responseCode =
+    error &&
+    typeof error === 'object' &&
+    'responseCode' in error &&
+    typeof error.responseCode === 'number'
+      ? error.responseCode
+      : undefined;
+  return { code, responseCode };
 }

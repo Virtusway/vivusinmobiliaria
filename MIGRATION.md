@@ -1,4 +1,6 @@
-# Migration status
+# Migration history
+
+This records the October migration and its verification at that time. For current behavior, content ownership, form delivery, retention and deployment procedures, use [README.md](README.md). The November improvements intentionally change image URLs, inventory and translations, so a historical live-content comparison is no longer an equality check.
 
 Compared with the live WordPress site on 5 October 2026. All URLs in its page sitemap are covered by an Astro page or one of the three homepage redirects. The site builds 41 routed pages plus the 404 page, across Spanish, English and Valencian. Its sitemap contains 35 indexable pages; landing and thank-you pages remain excluded.
 
@@ -38,11 +40,11 @@ The repeatable audit is `pnpm audit:migration --live`, after building. Evidence 
 
 The production WordPress deployment was not changed. Before replacing it with the Astro build:
 
-1. Configure `EMAIL_USER` and `EMAIL_PASS` as runtime environment variables in Netlify for an Office365 mailbox with SMTP authentication enabled. Set `EMAIL_TO` to override the original WordPress recipient, `crm@virtusway.com`. See `.env.example`. No database or Netlify Forms configuration is required.
+1. Configure `EMAIL_USER` and `EMAIL_PASS` as runtime environment variables in Netlify for an Office365 mailbox with SMTP authentication enabled. Set `EMAIL_TO` to override the original WordPress recipient, `crm@virtusway.com`. See `.env.example`. No Netlify Forms configuration is required. Failed deliveries now use the private Netlify Blobs recovery store described in the README.
 2. Submit contact, home-tab and recruitment forms on Netlify. Confirm email delivery, reply-to addresses, all submitted fields and the localized thank-you redirects.
 3. Verify the three 301 homepage aliases and the 404 status on the deployed host. Local checks validate the Netlify configuration, not the host's response.
 
-Content is static. Updating listings or partner companies requires updating the migrated HTML or refreshing it from WordPress and rebuilding. Idealista links and existing translations are preserved. Some English-source sections remain Spanish, including the accessibility statement; the live site provides no Valencian accessibility statement, so its footer uses the Spanish statement without claiming a Valencian hreflang alternate.
+Content is static. Listings now come from `src/data/listings.json`; partner companies remain in maintained HTML. English marketing content and the accessibility statement have since been translated. The Valencian footer still links to the Spanish accessibility statement without claiming a Valencian hreflang alternate.
 
 ## Form delivery update, 9 October 2026
 

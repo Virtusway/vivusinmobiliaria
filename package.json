@@ -12,17 +12,20 @@
     "check:forms": "node scripts/check-forms.mjs",
     "audit:migration": "python scripts/audit-migration.py",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "audit:assets": "node scripts/audit-assets.mjs"
   },
   "dependencies": {
-    "@astrojs/netlify": "^8.2.9",
-    "astro": "^7.3.5",
-    "nodemailer": "^8.0.11"
+    "@astrojs/netlify": "^8.2.14",
+    "@netlify/blobs": "^11.1.11",
+    "astro": "^7.4.13",
+    "nodemailer": "^10.6.1",
+    "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@types/node": "^25.9.9",
-    "@types/nodemailer": "^8.0.2",
+    "@astrojs/check": "^0.9.12",
+    "@netlify/functions": "^6.1.2",
+    "@types/node": "^24.19.4",
     "typescript": "^6.0.3",
     "vite-plus": "catalog:"
   },

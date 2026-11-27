@@ -15,14 +15,14 @@ Referrer-Policy = "strict-origin-when-cross-origin"
 Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
 [[headers]]
-for = "/wp-content/themes/vivus/assets/*"
+for = "/_astro/*"
 [headers.values]
 Cache-Control = "public, max-age=31536000, immutable"
 
 [[headers]]
-for = "/wp-content/uploads/*"
+for = "/wp-content/*"
 [headers.values]
-Cache-Control = "public, max-age=31536000, immutable"
+Cache-Control = "public, max-age=0, must-revalidate"
 
 [[redirects]]
 from = "/inicio/"

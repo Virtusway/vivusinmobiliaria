@@ -2,16 +2,17 @@ import { defineConfig } from 'vite-plus';
 
 // Astro builds the site; Vite+ only provides formatting (oxfmt), linting (oxlint) and `vp check`.
 // Vendored WordPress assets and the generated page HTML are not ours to format or lint.
-const vendoredAndGenerated = ['public/wp-content/**', 'src/content/wp-pages/**'];
+const vendoredAndGenerated = [
+  'public/wp-content/**',
+  'src/content/wp-pages/**',
+  'src/vendor/**',
+  'src/styles/vendor/**',
+];
 
 export default defineConfig({
   fmt: {
     singleQuote: true,
-    ignorePatterns: [
-      ...vendoredAndGenerated,
-      // The migration and audit scripts JSON.parse the `migratedRoutes` literal, so it must stay JSON.
-      'src/data/routes.ts',
-    ],
+    ignorePatterns: vendoredAndGenerated,
   },
   lint: {
     ignorePatterns: vendoredAndGenerated,

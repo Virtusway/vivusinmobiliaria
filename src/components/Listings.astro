@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import listings from '../data/listings.json';
+import type { Locale } from '../data/routes';
+import { sourceImage } from '../lib/images';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const copy = {
+  es: { view: 'Ver propiedad en Idealista', previous: 'Ver propiedad anterior', next: 'Ver propiedad siguiente', all: 'Conoce todas las propiedades' },
+  en: { view: 'View property on Idealista', previous: 'Previous property', next: 'Next property', all: 'Discover all the properties' },
+  ca: { view: 'Veure propietat en Idealista', previous: 'Veure propietat anterior', next: 'Veure propietat següent', all: 'Coneix totes les propietats' },
+}[locale];
+---
+<section class="section gallery"><div class="container-fluid">
+  <div class="swiper">
+    <div class="swiper-wrapper items">
+      {listings.map((listing) => <div class="swiper-slide item"><div class="image">
+        <a href={listing.href} target="_blank" rel="noopener noreferrer" aria-label={`${copy.view}: ${listing.id}`}></a>
+        <Image src={sourceImage(listing.image)} alt={listing.alt[locale]} class="img-fluid rounded" width={1280} widths={[320, 640, 960, 1280]} sizes="(min-width: 992px) 33vw, 100vw" format="webp" loading="lazy" decoding="async" />
+      </div></div>)}
+    </div>
+    <div class="swiper-button-prev" role="button" tabindex="0" aria-label={copy.previous}></div>
+    <div class="swiper-button-next" role="button" tabindex="0" aria-label={copy.next}></div>
+  </div>
+  <div class="buttons mt-4 text-center"><a href="https://www.idealista.com/pro/vivus-inmobiliaria/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">{copy.all}</a></div>
+</div></section>

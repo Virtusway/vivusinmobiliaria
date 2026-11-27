@@ -1,6 +1,8 @@
 ---
 import type { MigratedRoute } from '../data/routes';
 import ContactForm from './ContactForm.astro';
+import Listings from './Listings.astro';
+import { optimizeContentImages } from '../lib/images';
 import type { FormVariant } from '../data/forms';
 
 interface Props {
@@ -9,7 +11,8 @@ interface Props {
 
 type ContentPart =
   | { type: 'html'; value: string }
-  | { type: 'form'; value: FormVariant };
+  | { type: 'form'; value: FormVariant }
+  | { type: 'listings' };
 
 const { route } = Astro.props;
 const pages = import.meta.glob<string>('../content/wp-pages/*.html', {
@@ -18,12 +21,14 @@ const pages = import.meta.glob<string>('../content/wp-pages/*.html', {
   eager: true,
 });
 
-const html = pages[`../content/wp-pages/${route.contentFile}`];
-if (!html?.trim()) throw new Error(`Missing page content: ${route.contentFile}`);
+const source = pages[`../content/wp-pages/${route.contentFile}`];
+if (!source?.trim()) throw new Error(`Missing page content: ${route.contentFile}`);
+
+const html = await optimizeContentImages(source);
 
 function splitContent(content: string): ContentPart[] {
   const parts: ContentPart[] = [];
-  const pattern = /<!--NETLIFY_FORM:(contactForm|tabForm|rrhhForm)-->/g;
+  const pattern = /<!--(?:NETLIFY_FORM:(contactForm|tabForm|rrhhForm)|LISTINGS)-->/g;
   let cursor = 0;
   let match: RegExpExecArray | null;
 
@@ -31,6 +36,7 @@ function splitContent(content: string): ContentPart[] {
     if (match.index > cursor) {
       parts.push({ type: 'html', value: content.slice(cursor, match.index) });
     }
+    if (match[0] === '<!--LISTINGS-->') parts.push({ type: 'listings' });
     const variant = match[1];
     if (variant === 'contactForm' || variant === 'tabForm' || variant === 'rrhhForm') {
       parts.push({ type: 'form', value: variant });
@@ -51,5 +57,6 @@ const parts = splitContent(html);
 {parts.map((part) => (
   part.type === 'html'
     ? <Fragment set:html={part.value} />
+    : part.type === 'listings' ? <Listings locale={route.locale} />
     : <ContactForm locale={route.locale} variant={part.value} sourcePath={route.path} />
 ))}
