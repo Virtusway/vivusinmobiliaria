@@ -77,7 +77,7 @@ export const localeConfig: Record<
         href: '/ca/politica-de-privacitat/',
         rel: 'privacy-policy',
       },
-      { label: 'Accessibilitat', href: '/accesibilidad/' },
+      { label: 'Accessibilitat', href: '/ca/accessibilitat/' },
     ],
     footerEmail: 'info@vivusinmobiliaria.com',
     buyerLabel: 'Agent Comprador',

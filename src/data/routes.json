@@ -523,7 +523,8 @@
     "alternates": {
       "es": "/accesibilidad/",
       "en": "/en/accesibilidad/",
-      "fr": "/fr/accessibilite/"
+      "fr": "/fr/accessibilite/",
+      "ca": "/ca/accessibilitat/"
     },
     "bodyClass": "",
     "contentFile": "es-accesibilidad.html",
@@ -570,7 +571,8 @@
     "alternates": {
       "es": "/accesibilidad/",
       "en": "/en/accesibilidad/",
-      "fr": "/fr/accessibilite/"
+      "fr": "/fr/accessibilite/",
+      "ca": "/ca/accessibilitat/"
     },
     "bodyClass": "",
     "contentFile": "en-accesibilidad.html",
@@ -861,7 +863,8 @@
     "alternates": {
       "es": "/accesibilidad/",
       "en": "/en/accesibilidad/",
-      "fr": "/fr/accessibilite/"
+      "fr": "/fr/accessibilite/",
+      "ca": "/ca/accessibilitat/"
     },
     "bodyClass": "",
     "contentFile": "fr-accessibilite.html",
@@ -883,5 +886,21 @@
     "contentFile": "fr-merci.html",
     "group": "thanks",
     "noindex": true
+  },
+  {
+    "locale": "ca",
+    "path": "/ca/accessibilitat/",
+    "sourceUrl": "https://vivusinmobiliaria.com/accesibilidad/",
+    "title": "Accessibilitat - Vivus",
+    "description": "Declaració d'accessibilitat web.",
+    "alternates": {
+      "es": "/accesibilidad/",
+      "en": "/en/accesibilidad/",
+      "ca": "/ca/accessibilitat/",
+      "fr": "/fr/accessibilite/"
+    },
+    "bodyClass": "",
+    "contentFile": "ca-accessibilitat.html",
+    "group": "accessibility"
   }
 ]
