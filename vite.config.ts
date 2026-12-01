@@ -1,12 +1,16 @@
 import { defineConfig } from 'vite-plus';
 
 // Astro builds the site; Vite+ only provides formatting (oxfmt), linting (oxlint) and `vp check`.
-// Vendored WordPress assets and the generated page HTML are not ours to format or lint.
+// Vendored WordPress assets, the generated page HTML and the third-party agent skills are not
+// ours to format or lint.
 const vendoredAndGenerated = [
   'public/wp-content/**',
   'src/content/wp-pages/**',
   'src/vendor/**',
   'src/styles/vendor/**',
+  '.agents/**',
+  '.claude/**',
+  'skills-lock.json',
 ];
 
 export default defineConfig({
