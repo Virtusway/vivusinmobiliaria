@@ -28,7 +28,10 @@ export async function handleContactRequest({
   }
 
   const requestedLocale = readField(form, 'locale');
-  const locale = requestedLocale === 'en' || requestedLocale === 'ca' ? requestedLocale : 'es';
+  const locale =
+    requestedLocale === 'en' || requestedLocale === 'ca' || requestedLocale === 'fr'
+      ? requestedLocale
+      : 'es';
   const copy = formMessages[locale];
   const acceptsJson = request.headers.get('accept')?.includes('application/json');
   const respond = (message: string, status: number) => {

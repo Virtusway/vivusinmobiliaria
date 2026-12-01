@@ -6,7 +6,8 @@
     "alt": {
       "es": "Vista frontal del solar",
       "en": "Front view of the plot",
-      "ca": "Vista frontal del solar"
+      "ca": "Vista frontal del solar",
+      "fr": "Vue de face du terrain"
     }
   },
   {
@@ -16,7 +17,8 @@
     "alt": {
       "es": "Interior de la propiedad anunciada",
       "en": "Interior of the listed property",
-      "ca": "Interior de la propietat anunciada"
+      "ca": "Interior de la propietat anunciada",
+      "fr": "Intérieur du bien annoncé"
     }
   },
   {
@@ -26,7 +28,8 @@
     "alt": {
       "es": "Interior de la vivienda anunciada",
       "en": "Interior of the listed home",
-      "ca": "Interior de la vivenda anunciada"
+      "ca": "Interior de la vivenda anunciada",
+      "fr": "Intérieur du logement annoncé"
     }
   },
   {
@@ -36,7 +39,8 @@
     "alt": {
       "es": "Vista de la propiedad anunciada",
       "en": "View of the listed property",
-      "ca": "Vista de la propietat anunciada"
+      "ca": "Vista de la propietat anunciada",
+      "fr": "Vue du bien annoncé"
     }
   },
   {
@@ -46,7 +50,8 @@
     "alt": {
       "es": "Cocina de la vivienda anunciada",
       "en": "Kitchen of the listed home",
-      "ca": "Cuina de la vivenda anunciada"
+      "ca": "Cuina de la vivenda anunciada",
+      "fr": "Cuisine du logement annoncé"
     }
   }
 ]

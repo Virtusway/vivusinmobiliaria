@@ -8,7 +8,8 @@
     "alternates": {
       "es": "/",
       "en": "/en/",
-      "ca": "/ca/"
+      "ca": "/ca/",
+      "fr": "/fr/"
     },
     "bodyClass": "home",
     "contentFile": "es-root.html",
@@ -23,7 +24,8 @@
     "alternates": {
       "es": "/conocenos/",
       "en": "/en/about-us/",
-      "ca": "/ca/coneix-nos/"
+      "ca": "/ca/coneix-nos/",
+      "fr": "/fr/a-propos/"
     },
     "bodyClass": "",
     "contentFile": "es-conocenos.html",
@@ -38,7 +40,8 @@
     "alternates": {
       "es": "/servicios/",
       "en": "/en/services/",
-      "ca": "/ca/serveis/"
+      "ca": "/ca/serveis/",
+      "fr": "/fr/services/"
     },
     "bodyClass": "",
     "contentFile": "es-servicios.html",
@@ -53,7 +56,8 @@
     "alternates": {
       "es": "/confiamos-en/",
       "en": "/en/we-trust/",
-      "ca": "/ca/confiem-en/"
+      "ca": "/ca/confiem-en/",
+      "fr": "/fr/ils-nous-font-confiance/"
     },
     "bodyClass": "",
     "contentFile": "es-confiamos-en.html",
@@ -68,7 +72,8 @@
     "alternates": {
       "es": "/emprendedores/",
       "en": "/en/entrepreneurs/",
-      "ca": "/ca/emprenedors/"
+      "ca": "/ca/emprenedors/",
+      "fr": "/fr/entrepreneurs/"
     },
     "bodyClass": "",
     "contentFile": "es-emprendedores.html",
@@ -83,7 +88,8 @@
     "alternates": {
       "es": "/contacto/",
       "en": "/en/contact/",
-      "ca": "/ca/contacte/"
+      "ca": "/ca/contacte/",
+      "fr": "/fr/contact/"
     },
     "bodyClass": "",
     "contentFile": "es-contacto.html",
@@ -98,7 +104,8 @@
     "alternates": {
       "es": "/landing/",
       "en": "/en/landing-en/",
-      "ca": "/ca/landing-ca/"
+      "ca": "/ca/landing-ca/",
+      "fr": "/fr/agent-acheteur/"
     },
     "bodyClass": "",
     "contentFile": "es-landing.html",
@@ -114,7 +121,8 @@
     "alternates": {
       "es": "/politica-de-cookies/",
       "en": "/en/cookies-policy/",
-      "ca": "/ca/politica-de-cookies-2/"
+      "ca": "/ca/politica-de-cookies-2/",
+      "fr": "/fr/politique-de-cookies/"
     },
     "bodyClass": "",
     "contentFile": "es-politica-de-cookies.html",
@@ -129,7 +137,8 @@
     "alternates": {
       "es": "/aviso-legal/",
       "en": "/en/legal-warning/",
-      "ca": "/ca/avis-legal/"
+      "ca": "/ca/avis-legal/",
+      "fr": "/fr/mentions-legales/"
     },
     "bodyClass": "",
     "contentFile": "es-aviso-legal.html",
@@ -144,7 +153,8 @@
     "alternates": {
       "es": "/politica-de-privacidad/",
       "en": "/en/privacy-policy/",
-      "ca": "/ca/politica-de-privacitat/"
+      "ca": "/ca/politica-de-privacitat/",
+      "fr": "/fr/politique-de-confidentialite/"
     },
     "bodyClass": "",
     "contentFile": "es-politica-de-privacidad.html",
@@ -159,7 +169,8 @@
     "alternates": {
       "es": "/",
       "en": "/en/",
-      "ca": "/ca/"
+      "ca": "/ca/",
+      "fr": "/fr/"
     },
     "bodyClass": "home",
     "contentFile": "en-root.html",
@@ -174,7 +185,8 @@
     "alternates": {
       "es": "/conocenos/",
       "en": "/en/about-us/",
-      "ca": "/ca/coneix-nos/"
+      "ca": "/ca/coneix-nos/",
+      "fr": "/fr/a-propos/"
     },
     "bodyClass": "",
     "contentFile": "en-about-us.html",
@@ -189,7 +201,8 @@
     "alternates": {
       "es": "/servicios/",
       "en": "/en/services/",
-      "ca": "/ca/serveis/"
+      "ca": "/ca/serveis/",
+      "fr": "/fr/services/"
     },
     "bodyClass": "",
     "contentFile": "en-services.html",
@@ -204,7 +217,8 @@
     "alternates": {
       "es": "/confiamos-en/",
       "en": "/en/we-trust/",
-      "ca": "/ca/confiem-en/"
+      "ca": "/ca/confiem-en/",
+      "fr": "/fr/ils-nous-font-confiance/"
     },
     "bodyClass": "",
     "contentFile": "en-we-trust.html",
@@ -219,7 +233,8 @@
     "alternates": {
       "es": "/emprendedores/",
       "en": "/en/entrepreneurs/",
-      "ca": "/ca/emprenedors/"
+      "ca": "/ca/emprenedors/",
+      "fr": "/fr/entrepreneurs/"
     },
     "bodyClass": "",
     "contentFile": "en-entrepreneurs.html",
@@ -234,7 +249,8 @@
     "alternates": {
       "es": "/contacto/",
       "en": "/en/contact/",
-      "ca": "/ca/contacte/"
+      "ca": "/ca/contacte/",
+      "fr": "/fr/contact/"
     },
     "bodyClass": "",
     "contentFile": "en-contact.html",
@@ -249,7 +265,8 @@
     "alternates": {
       "es": "/landing/",
       "en": "/en/landing-en/",
-      "ca": "/ca/landing-ca/"
+      "ca": "/ca/landing-ca/",
+      "fr": "/fr/agent-acheteur/"
     },
     "bodyClass": "",
     "contentFile": "en-landing-en.html",
@@ -265,7 +282,8 @@
     "alternates": {
       "es": "/politica-de-cookies/",
       "en": "/en/cookies-policy/",
-      "ca": "/ca/politica-de-cookies-2/"
+      "ca": "/ca/politica-de-cookies-2/",
+      "fr": "/fr/politique-de-cookies/"
     },
     "bodyClass": "",
     "contentFile": "en-cookies-policy.html",
@@ -280,7 +298,8 @@
     "alternates": {
       "es": "/politica-de-privacidad/",
       "en": "/en/privacy-policy/",
-      "ca": "/ca/politica-de-privacitat/"
+      "ca": "/ca/politica-de-privacitat/",
+      "fr": "/fr/politique-de-confidentialite/"
     },
     "bodyClass": "",
     "contentFile": "en-privacy-policy.html",
@@ -295,7 +314,8 @@
     "alternates": {
       "es": "/aviso-legal/",
       "en": "/en/legal-warning/",
-      "ca": "/ca/avis-legal/"
+      "ca": "/ca/avis-legal/",
+      "fr": "/fr/mentions-legales/"
     },
     "bodyClass": "",
     "contentFile": "en-legal-warning.html",
@@ -310,7 +330,8 @@
     "alternates": {
       "es": "/",
       "en": "/en/",
-      "ca": "/ca/"
+      "ca": "/ca/",
+      "fr": "/fr/"
     },
     "bodyClass": "home",
     "contentFile": "ca-root.html",
@@ -325,7 +346,8 @@
     "alternates": {
       "es": "/conocenos/",
       "en": "/en/about-us/",
-      "ca": "/ca/coneix-nos/"
+      "ca": "/ca/coneix-nos/",
+      "fr": "/fr/a-propos/"
     },
     "bodyClass": "",
     "contentFile": "ca-coneix-nos.html",
@@ -340,7 +362,8 @@
     "alternates": {
       "es": "/servicios/",
       "en": "/en/services/",
-      "ca": "/ca/serveis/"
+      "ca": "/ca/serveis/",
+      "fr": "/fr/services/"
     },
     "bodyClass": "",
     "contentFile": "ca-serveis.html",
@@ -355,7 +378,8 @@
     "alternates": {
       "es": "/confiamos-en/",
       "en": "/en/we-trust/",
-      "ca": "/ca/confiem-en/"
+      "ca": "/ca/confiem-en/",
+      "fr": "/fr/ils-nous-font-confiance/"
     },
     "bodyClass": "",
     "contentFile": "ca-confiem-en.html",
@@ -370,7 +394,8 @@
     "alternates": {
       "es": "/emprendedores/",
       "en": "/en/entrepreneurs/",
-      "ca": "/ca/emprenedors/"
+      "ca": "/ca/emprenedors/",
+      "fr": "/fr/entrepreneurs/"
     },
     "bodyClass": "",
     "contentFile": "ca-emprenedors.html",
@@ -385,7 +410,8 @@
     "alternates": {
       "es": "/contacto/",
       "en": "/en/contact/",
-      "ca": "/ca/contacte/"
+      "ca": "/ca/contacte/",
+      "fr": "/fr/contact/"
     },
     "bodyClass": "",
     "contentFile": "ca-contacte.html",
@@ -400,7 +426,8 @@
     "alternates": {
       "es": "/landing/",
       "en": "/en/landing-en/",
-      "ca": "/ca/landing-ca/"
+      "ca": "/ca/landing-ca/",
+      "fr": "/fr/agent-acheteur/"
     },
     "bodyClass": "",
     "contentFile": "ca-landing-ca.html",
@@ -416,7 +443,8 @@
     "alternates": {
       "es": "/politica-de-cookies/",
       "en": "/en/cookies-policy/",
-      "ca": "/ca/politica-de-cookies-2/"
+      "ca": "/ca/politica-de-cookies-2/",
+      "fr": "/fr/politique-de-cookies/"
     },
     "bodyClass": "",
     "contentFile": "ca-politica-de-cookies-2.html",
@@ -431,7 +459,8 @@
     "alternates": {
       "es": "/politica-de-privacidad/",
       "en": "/en/privacy-policy/",
-      "ca": "/ca/politica-de-privacitat/"
+      "ca": "/ca/politica-de-privacitat/",
+      "fr": "/fr/politique-de-confidentialite/"
     },
     "bodyClass": "",
     "contentFile": "ca-politica-de-privacitat.html",
@@ -446,7 +475,8 @@
     "alternates": {
       "es": "/aviso-legal/",
       "en": "/en/legal-warning/",
-      "ca": "/ca/avis-legal/"
+      "ca": "/ca/avis-legal/",
+      "fr": "/fr/mentions-legales/"
     },
     "bodyClass": "",
     "contentFile": "ca-avis-legal.html",
@@ -461,7 +491,8 @@
     "alternates": {
       "es": "/guia-de-inversion-y-estilo-de-vida/",
       "en": "/en/investment-and-lifestyle-guide/",
-      "ca": "/ca/guia-dinversio-i-estil-de-vida/"
+      "ca": "/ca/guia-dinversio-i-estil-de-vida/",
+      "fr": "/fr/guide-investissement-et-style-de-vie/"
     },
     "bodyClass": "",
     "contentFile": "es-guia-de-inversion-y-estilo-de-vida.html",
@@ -476,7 +507,8 @@
     "alternates": {
       "es": "/servicios-inmobiliarios-360/",
       "en": "/en/360o-real-estate-services/",
-      "ca": "/ca/serveis-immobiliaris-360/"
+      "ca": "/ca/serveis-immobiliaris-360/",
+      "fr": "/fr/services-immobiliers-360/"
     },
     "bodyClass": "",
     "contentFile": "es-servicios-inmobiliarios-360.html",
@@ -490,7 +522,8 @@
     "description": "Declaración de accesibilidad web",
     "alternates": {
       "es": "/accesibilidad/",
-      "en": "/en/accesibilidad/"
+      "en": "/en/accesibilidad/",
+      "fr": "/fr/accessibilite/"
     },
     "bodyClass": "",
     "contentFile": "es-accesibilidad.html",
@@ -505,7 +538,8 @@
     "alternates": {
       "es": "/guia-de-inversion-y-estilo-de-vida/",
       "en": "/en/investment-and-lifestyle-guide/",
-      "ca": "/ca/guia-dinversio-i-estil-de-vida/"
+      "ca": "/ca/guia-dinversio-i-estil-de-vida/",
+      "fr": "/fr/guide-investissement-et-style-de-vie/"
     },
     "bodyClass": "",
     "contentFile": "en-investment-and-lifestyle-guide.html",
@@ -520,7 +554,8 @@
     "alternates": {
       "es": "/servicios-inmobiliarios-360/",
       "en": "/en/360o-real-estate-services/",
-      "ca": "/ca/serveis-immobiliaris-360/"
+      "ca": "/ca/serveis-immobiliaris-360/",
+      "fr": "/fr/services-immobiliers-360/"
     },
     "bodyClass": "",
     "contentFile": "en-360o-real-estate-services.html",
@@ -534,7 +569,8 @@
     "description": "Accessibility statement and contact information for reporting access difficulties on the Vivus website.",
     "alternates": {
       "es": "/accesibilidad/",
-      "en": "/en/accesibilidad/"
+      "en": "/en/accesibilidad/",
+      "fr": "/fr/accessibilite/"
     },
     "bodyClass": "",
     "contentFile": "en-accesibilidad.html",
@@ -549,7 +585,8 @@
     "alternates": {
       "es": "/guia-de-inversion-y-estilo-de-vida/",
       "en": "/en/investment-and-lifestyle-guide/",
-      "ca": "/ca/guia-dinversio-i-estil-de-vida/"
+      "ca": "/ca/guia-dinversio-i-estil-de-vida/",
+      "fr": "/fr/guide-investissement-et-style-de-vie/"
     },
     "bodyClass": "",
     "contentFile": "ca-guia-dinversio-i-estil-de-vida.html",
@@ -564,7 +601,8 @@
     "alternates": {
       "es": "/servicios-inmobiliarios-360/",
       "en": "/en/360o-real-estate-services/",
-      "ca": "/ca/serveis-immobiliaris-360/"
+      "ca": "/ca/serveis-immobiliaris-360/",
+      "fr": "/fr/services-immobiliers-360/"
     },
     "bodyClass": "",
     "contentFile": "ca-serveis-immobiliaris-360.html",
@@ -579,7 +617,8 @@
     "alternates": {
       "es": "/gracias/",
       "en": "/en/thanks/",
-      "ca": "/ca/gracies/"
+      "ca": "/ca/gracies/",
+      "fr": "/fr/merci/"
     },
     "bodyClass": "",
     "contentFile": "es-gracias.html",
@@ -595,7 +634,8 @@
     "alternates": {
       "es": "/gracias/",
       "en": "/en/thanks/",
-      "ca": "/ca/gracies/"
+      "ca": "/ca/gracies/",
+      "fr": "/fr/merci/"
     },
     "bodyClass": "",
     "contentFile": "en-thanks.html",
@@ -611,10 +651,236 @@
     "alternates": {
       "es": "/gracias/",
       "en": "/en/thanks/",
-      "ca": "/ca/gracies/"
+      "ca": "/ca/gracies/",
+      "fr": "/fr/merci/"
     },
     "bodyClass": "",
     "contentFile": "ca-gracies.html",
+    "group": "thanks",
+    "noindex": true
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/",
+    "sourceUrl": "https://vivusinmobiliaria.com/",
+    "title": "Vivus - Agence immobilière",
+    "description": "Agence immobilière dans la Communauté valencienne. Nous vous accompagnons pour acheter, vendre ou louer votre logement avec un service complet et de confiance.",
+    "alternates": {
+      "es": "/",
+      "en": "/en/",
+      "ca": "/ca/",
+      "fr": "/fr/"
+    },
+    "bodyClass": "home",
+    "contentFile": "fr-root.html",
+    "group": "front"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/a-propos/",
+    "sourceUrl": "https://vivusinmobiliaria.com/conocenos/",
+    "title": "À propos - Vivus",
+    "description": "Nous sommes une agence d’intermédiation immobilière qui travaille à maximiser les résultats lors de l’achat, de la vente ou de la location de votre bien.",
+    "alternates": {
+      "es": "/conocenos/",
+      "en": "/en/about-us/",
+      "ca": "/ca/coneix-nos/",
+      "fr": "/fr/a-propos/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-a-propos.html",
+    "group": "about"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/services/",
+    "sourceUrl": "https://vivusinmobiliaria.com/servicios/",
+    "title": "Services - Vivus",
+    "description": "Nous travaillons de manière globale et coordonnée pour vous offrir un service immobilier complet, du début à la fin.",
+    "alternates": {
+      "es": "/servicios/",
+      "en": "/en/services/",
+      "ca": "/ca/serveis/",
+      "fr": "/fr/services/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-services.html",
+    "group": "services"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/ils-nous-font-confiance/",
+    "sourceUrl": "https://vivusinmobiliaria.com/confiamos-en/",
+    "title": "Ils nous font confiance - Vivus",
+    "description": "Des entreprises de confiance pour l’entretien et l’amélioration de votre logement, recommandées par Vivus Inmobiliaria.",
+    "alternates": {
+      "es": "/confiamos-en/",
+      "en": "/en/we-trust/",
+      "ca": "/ca/confiem-en/",
+      "fr": "/fr/ils-nous-font-confiance/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-ils-nous-font-confiance.html",
+    "group": "trust"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/entrepreneurs/",
+    "sourceUrl": "https://vivusinmobiliaria.com/emprendedores/",
+    "title": "Entrepreneurs - Vivus",
+    "description": "Rejoignez l’équipe Vivus et développez votre carrière dans l’immobilier.",
+    "alternates": {
+      "es": "/emprendedores/",
+      "en": "/en/entrepreneurs/",
+      "ca": "/ca/emprenedors/",
+      "fr": "/fr/entrepreneurs/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-entrepreneurs.html",
+    "group": "entrepreneurs"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/contact/",
+    "sourceUrl": "https://vivusinmobiliaria.com/contacto/",
+    "title": "Contact - Vivus",
+    "description": "Contactez Vivus Inmobiliaria. Nous répondons à vos questions pour acheter, vendre ou louer votre logement.",
+    "alternates": {
+      "es": "/contacto/",
+      "en": "/en/contact/",
+      "ca": "/ca/contacte/",
+      "fr": "/fr/contact/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-contact.html",
+    "group": "contact"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/agent-acheteur/",
+    "sourceUrl": "https://vivusinmobiliaria.com/landing/",
+    "title": "Agent acheteur en Méditerranée - Vivus",
+    "description": "Biens à Canet d’En Berenguer et Puerto de Sagunto. Découvrez les opportunités immobilières de la côte valencienne.",
+    "alternates": {
+      "es": "/landing/",
+      "en": "/en/landing-en/",
+      "ca": "/ca/landing-ca/",
+      "fr": "/fr/agent-acheteur/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-agent-acheteur.html",
+    "group": "landing",
+    "noindex": true
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/politique-de-cookies/",
+    "sourceUrl": "https://vivusinmobiliaria.com/politica-de-cookies/",
+    "title": "Politique de cookies - Vivus",
+    "description": "Politique de cookies de Vivus Inmobiliaria : quels cookies nous utilisons et comment les gérer.",
+    "alternates": {
+      "es": "/politica-de-cookies/",
+      "en": "/en/cookies-policy/",
+      "ca": "/ca/politica-de-cookies-2/",
+      "fr": "/fr/politique-de-cookies/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-politique-de-cookies.html",
+    "group": "cookies"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/mentions-legales/",
+    "sourceUrl": "https://vivusinmobiliaria.com/aviso-legal/",
+    "title": "Mentions légales - Vivus",
+    "description": "Mentions légales de Vivus Inmobiliaria : informations légales et conditions d’utilisation du site.",
+    "alternates": {
+      "es": "/aviso-legal/",
+      "en": "/en/legal-warning/",
+      "ca": "/ca/avis-legal/",
+      "fr": "/fr/mentions-legales/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-mentions-legales.html",
+    "group": "legal"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/politique-de-confidentialite/",
+    "sourceUrl": "https://vivusinmobiliaria.com/politica-de-privacidad/",
+    "title": "Politique de confidentialité - Vivus",
+    "description": "Politique de confidentialité de Vivus Inmobiliaria : comment nous traitons et protégeons vos données personnelles.",
+    "alternates": {
+      "es": "/politica-de-privacidad/",
+      "en": "/en/privacy-policy/",
+      "ca": "/ca/politica-de-privacitat/",
+      "fr": "/fr/politique-de-confidentialite/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-politique-de-confidentialite.html",
+    "group": "privacy"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/guide-investissement-et-style-de-vie/",
+    "sourceUrl": "https://vivusinmobiliaria.com/guia-de-inversion-y-estilo-de-vida/",
+    "title": "Guide d’investissement et d’art de vivre - Vivus",
+    "description": "Guide d’investissement et d’art de vivre sur la côte : qualité de vie et opportunités pour investir.",
+    "alternates": {
+      "es": "/guia-de-inversion-y-estilo-de-vida/",
+      "en": "/en/investment-and-lifestyle-guide/",
+      "ca": "/ca/guia-dinversio-i-estil-de-vida/",
+      "fr": "/fr/guide-investissement-et-style-de-vie/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-guide-investissement-et-style-de-vie.html",
+    "group": "lifestyle-guide"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/services-immobiliers-360/",
+    "sourceUrl": "https://vivusinmobiliaria.com/servicios-inmobiliarios-360/",
+    "title": "Services immobiliers 360º - Vivus",
+    "description": "Services immobiliers 360º : nous accompagnons tout le processus de vente pour que votre réussite soit notre objectif.",
+    "alternates": {
+      "es": "/servicios-inmobiliarios-360/",
+      "en": "/en/360o-real-estate-services/",
+      "ca": "/ca/serveis-immobiliaris-360/",
+      "fr": "/fr/services-immobiliers-360/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-services-immobiliers-360.html",
+    "group": "services-360"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/accessibilite/",
+    "sourceUrl": "https://vivusinmobiliaria.com/accesibilidad/",
+    "title": "Accessibilité - Vivus",
+    "description": "Déclaration d’accessibilité web.",
+    "alternates": {
+      "es": "/accesibilidad/",
+      "en": "/en/accesibilidad/",
+      "fr": "/fr/accessibilite/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-accessibilite.html",
+    "group": "accessibility"
+  },
+  {
+    "locale": "fr",
+    "path": "/fr/merci/",
+    "sourceUrl": "",
+    "title": "Merci - Vivus",
+    "description": "Votre message a bien été envoyé.",
+    "alternates": {
+      "es": "/gracias/",
+      "en": "/en/thanks/",
+      "ca": "/ca/gracies/",
+      "fr": "/fr/merci/"
+    },
+    "bodyClass": "",
+    "contentFile": "fr-merci.html",
     "group": "thanks",
     "noindex": true
   }

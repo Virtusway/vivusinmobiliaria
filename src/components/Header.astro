@@ -12,9 +12,10 @@ const languages: Array<{ locale: Locale; hreflang: string; label: string }> = [
   { locale: 'es', hreflang: 'es-ES', label: 'Español' },
   { locale: 'en', hreflang: 'en-US', label: 'English' },
   { locale: 'ca', hreflang: 'ca', label: 'Valencià' },
+  { locale: 'fr', hreflang: 'fr-FR', label: 'Français' },
 ];
-const menuLabel = { es: 'Abrir menú de navegación', en: 'Open navigation menu', ca: 'Obri el menú de navegació' }[route.locale];
-const navigationLabel = { es: 'Navegación principal', en: 'Main navigation', ca: 'Navegació principal' }[route.locale];
+const menuLabel = { es: 'Abrir menú de navegación', en: 'Open navigation menu', ca: 'Obri el menú de navegació', fr: 'Ouvrir le menu de navigation' }[route.locale];
+const navigationLabel = { es: 'Navegación principal', en: 'Main navigation', ca: 'Navegació principal', fr: 'Navigation principale' }[route.locale];
 ---
 
 <header class="header"><div class="container">

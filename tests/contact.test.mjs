@@ -28,9 +28,9 @@ function submission({ variant = 'contactForm', locale = 'es', changes = {}, json
   });
 }
 
-const successPaths = { es: '/gracias/', en: '/en/thanks/', ca: '/ca/gracies/' };
+const successPaths = { es: '/gracias/', en: '/en/thanks/', ca: '/ca/gracies/', fr: '/fr/merci/' };
 for (const variant of ['contactForm', 'tabForm', 'rrhhForm']) {
-  for (const locale of ['es', 'en', 'ca']) {
+  for (const locale of ['es', 'en', 'ca', 'fr']) {
     void test(`${variant}-${locale} sends its fields before returning a localized success`, async () => {
       const sent = [];
       const transport = nodemailer.createTransport({ streamTransport: true, buffer: true });
@@ -119,7 +119,7 @@ void test('honeypot returns success without sending email', async () => {
 });
 
 void test('native submissions redirect only after email sends', async () => {
-  for (const locale of ['es', 'en', 'ca']) {
+  for (const locale of ['es', 'en', 'ca', 'fr']) {
     let sent = false;
     const response = await handleContactRequest({
       saveFailure: async () => {},

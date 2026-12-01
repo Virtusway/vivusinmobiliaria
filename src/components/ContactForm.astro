@@ -59,6 +59,19 @@ const copy = {
     location: 'Població',
     terms: 'Accepto els <a href="/wp-content/uploads/2026/01/Condiciones-de-uso.pdf" target="_blank" rel="noopener">termes</a> i les <a href="/wp-content/uploads/2026/01/Politica-de-privacidad.pdf" target="_blank" rel="noopener">condicions</a>.',
   },
+  fr: {
+    send: 'Envoyer',
+    contactSubject: 'Nouveau contact depuis le site Vivus',
+    rrhhSubject: 'Nouveau contact entrepreneurs depuis Vivus',
+    name: 'Nom et prénom',
+    phone: 'Téléphone',
+    email: 'E-mail',
+    message: 'Message',
+    comments: 'Commentaires',
+    age: 'Âge',
+    location: 'Commune',
+    terms: 'J’accepte les <a href="/fr/mentions-legales/">conditions d’utilisation</a> et la <a href="/fr/politique-de-confidentialite/">politique de confidentialité</a>.',
+  },
 }[locale];
 
 const formName = `${variant}-${locale}`;
@@ -166,7 +179,7 @@ function fieldName(field: Field) {
     const status = form.querySelector<HTMLElement>('[data-form-status]');
     if (!button || !status) return;
     const locale = form.dataset.locale;
-    const copy = formMessages[locale === 'en' || locale === 'ca' ? locale : 'es'];
+    const copy = formMessages[locale === 'en' || locale === 'ca' || locale === 'fr' ? locale : 'es'];
     const defaultLabel = button.textContent;
     let submitting = false;
 

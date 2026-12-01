@@ -1,6 +1,6 @@
 # Vivus Inmobiliaria
 
-Astro site in Spanish, English and Valencian, deployed on Netlify. Pages are static; forms use Office365 SMTP through a Netlify function. They do **not** use Netlify Forms.
+Astro site in Spanish, English, Valencian and French, deployed on Netlify. Pages are static; forms use Office365 SMTP through a Netlify function. They do **not** use Netlify Forms.
 
 ## Development and checks
 

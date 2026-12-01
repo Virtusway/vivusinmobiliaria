@@ -31,4 +31,14 @@ export const formMessages = {
     back: 'Torna al formulari',
     successPath: '/ca/gracies/',
   },
+  fr: {
+    reference: 'Référence',
+    rateLimited: 'Vous avez envoyé trop de demandes. Patientez une minute et réessayez.',
+    pending: 'Envoi...',
+    success: 'Nous avons bien reçu votre message.',
+    failed: 'Votre message n’a pas pu être envoyé. Réessayez dans quelques minutes.',
+    invalid: 'Vérifiez les champs obligatoires et acceptez les conditions générales.',
+    back: 'Retour au formulaire',
+    successPath: '/fr/merci/',
+  },
 };

@@ -2,6 +2,7 @@ const sliderCopy = {
   es: { prevSlideMessage: 'Diapositiva anterior', nextSlideMessage: 'Diapositiva siguiente' },
   en: { prevSlideMessage: 'Previous slide', nextSlideMessage: 'Next slide' },
   ca: { prevSlideMessage: 'Diapositiva anterior', nextSlideMessage: 'Diapositiva següent' },
+  fr: { prevSlideMessage: 'Diapositive précédente', nextSlideMessage: 'Diapositive suivante' },
 };
 const language = document.documentElement.lang.split('-')[0];
 const a11y = sliderCopy[language] ?? sliderCopy.es;

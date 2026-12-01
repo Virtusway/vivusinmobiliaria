@@ -196,7 +196,7 @@ def main():
             if args.live:
                 (CACHE / route["contentFile"]).write_text(html)
             # Fix these known source defects rather than reproducing dead policy links.
-            privacy = {"es": "/politica-de-privacidad/", "en": "/en/privacy-policy/", "ca": "/ca/politica-de-privacitat/"}[route["locale"]]
+            privacy = {"es": "/politica-de-privacidad/", "en": "/en/privacy-policy/", "ca": "/ca/politica-de-privacitat/", "fr": "/fr/politique-de-confidentialite/"}[route["locale"]]
             html = html.replace('href="/data_protection_policy.html"', f'href="{privacy}"')
             html = html.replace('href="/va/privacy-policy"', f'href="{privacy}"')
             live = Page(html)

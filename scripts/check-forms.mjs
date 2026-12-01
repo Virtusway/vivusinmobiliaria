@@ -2,9 +2,11 @@ import assert from 'node:assert/strict';
 
 const base = process.env.FORMS_TEST_URL ?? 'http://localhost:4321';
 const headers = { Accept: 'application/json', Origin: new URL(base).origin };
-const successPaths = { es: '/gracias/', en: '/en/thanks/', ca: '/ca/gracies/' };
-for (const variant of ['contactForm', 'tabForm', 'rrhhForm']) {
-  for (const locale of ['es', 'en', 'ca']) {
+const successPaths = { es: '/gracias/', en: '/en/thanks/', ca: '/ca/gracies/', fr: '/fr/merci/' };
+const variants = ['contactForm', 'tabForm', 'rrhhForm'];
+const locales = ['es', 'en', 'ca', 'fr'];
+for (const variant of variants) {
+  for (const locale of locales) {
     const body = { 'form-name': `${variant}-${locale}`, locale };
     const response = await fetch(new URL('/api/contact/', base), {
       method: 'POST',
@@ -35,5 +37,5 @@ for (const variant of ['contactForm', 'tabForm', 'rrhhForm']) {
   }
 }
 console.info(
-  'All nine form/language combinations pass API validation, honeypot and native redirect checks. No external email sent.',
+  `All ${variants.length * locales.length} form/language combinations pass API validation, honeypot and native redirect checks. No external email sent.`,
 );

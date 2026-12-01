@@ -1,7 +1,7 @@
 import routeData from './routes.json';
 export const SITE_URL = 'https://vivusinmobiliaria.com';
 
-export const locales = ['es', 'en', 'ca'] as const;
+export const locales = ['es', 'en', 'ca', 'fr'] as const;
 export type Locale = (typeof locales)[number];
 
 export type MigratedRoute = {

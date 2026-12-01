@@ -85,6 +85,32 @@ export const localeConfig: Record<
     buyerHref: '/ca/landing-ca/',
     cookiesPolicyHref: '/ca/politica-de-cookies-2/',
   },
+  fr: {
+    htmlLang: 'fr-FR',
+    label: 'Français',
+    homePath: '/fr/',
+    nav: [
+      { label: 'À propos', href: '/fr/a-propos/' },
+      { label: 'Entrepreneurs', href: '/fr/entrepreneurs/' },
+      { label: 'Art de vivre', href: '/fr/guide-investissement-et-style-de-vie/' },
+      { label: 'Services', href: '/fr/services-immobiliers-360/' },
+    ],
+    footerLinks: [
+      { label: 'Politique de cookies', href: '/fr/politique-de-cookies/' },
+      { label: 'Mentions légales', href: '/fr/mentions-legales/' },
+      {
+        label: 'Politique de confidentialité',
+        href: '/fr/politique-de-confidentialite/',
+        rel: 'privacy-policy',
+      },
+      { label: 'Accessibilité', href: '/fr/accessibilite/' },
+    ],
+    footerEmail: 'info@vivusinmobiliaria.com',
+    buyerLabel: 'Agent acheteur',
+    contactLabel: 'Contactez-nous',
+    buyerHref: '/fr/agent-acheteur/',
+    cookiesPolicyHref: '/fr/politique-de-cookies/',
+  },
 };
 
 export const contactInfo = {
