@@ -11,22 +11,12 @@ function slides() {
   // Home Gallery
   new window.Swiper('.page.home .gallery .swiper', {
     a11y,
-    effect: 'coverflow',
-    //grabCursor: true,
     centeredSlides: true,
     slidesPerView: 1,
     loop: true,
     navigation: {
       nextEl: '.gallery .swiper-button-next',
       prevEl: '.gallery .swiper-button-prev',
-    },
-
-    coverflowEffect: {
-      rotate: 50,
-      stretch: 0,
-      depth: 100,
-      modifier: 1,
-      slideShadows: true,
     },
 
     breakpoints: {

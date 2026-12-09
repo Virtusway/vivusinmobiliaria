@@ -1292,6 +1292,7 @@ input[type="radio"] ~ label{
 
 .page.home .gallery .item .image {
   position: relative;
+  aspect-ratio: 1 / 1;
 }
 .page.home .gallery .item .image a {
   position: absolute;

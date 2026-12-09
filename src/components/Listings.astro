@@ -17,7 +17,7 @@ const copy = {
     <div class="swiper-wrapper items">
       {listings.map((listing) => <div class="swiper-slide item"><div class="image">
         <a href={listing.href} target="_blank" rel="noopener noreferrer" aria-label={`${copy.view}: ${listing.id}`}></a>
-        <Image src={sourceImage(listing.image)} alt={listing.alt[locale]} class="img-fluid rounded" width={1280} widths={[320, 640, 960, 1280]} sizes="(min-width: 992px) 33vw, 100vw" format="webp" loading="lazy" decoding="async" />
+        <Image src={sourceImage(listing.image)} alt={listing.alt[locale]} class="img-fluid rounded" width={1280} widths={[320, 640, 960, 1280]} sizes="(min-width: 992px) 33vw, 100vw" format="webp" loading="eager" decoding="async" />
       </div></div>)}
     </div>
     <div class="swiper-button-prev" role="button" tabindex="0" aria-label={copy.previous}></div>

@@ -1,57 +1,57 @@
 [
   {
-    "id": "110310278",
-    "href": "https://www.idealista.com/inmueble/110310278/",
-    "image": "/wp-content/uploads/2026/02/PXL_20241006_095501489.jpg",
-    "alt": {
-      "es": "Vista frontal del solar",
-      "en": "Front view of the plot",
-      "ca": "Vista frontal del solar",
-      "fr": "Vue de face du terrain"
-    }
-  },
-  {
-    "id": "111673377",
-    "href": "https://www.idealista.com/inmueble/111673377/",
-    "image": "/wp-content/uploads/2026/06/IMG_20260526_163054.jpg",
-    "alt": {
-      "es": "Interior de la propiedad anunciada",
-      "en": "Interior of the listed property",
-      "ca": "Interior de la propietat anunciada",
-      "fr": "Intérieur du bien annoncé"
-    }
-  },
-  {
-    "id": "111671107",
-    "href": "https://www.idealista.com/inmueble/111671107/",
-    "image": "/wp-content/uploads/2026/06/IMG_20260522_192322.jpg",
-    "alt": {
-      "es": "Interior de la vivienda anunciada",
-      "en": "Interior of the listed home",
-      "ca": "Interior de la vivenda anunciada",
-      "fr": "Intérieur du logement annoncé"
-    }
-  },
-  {
-    "id": "110870247",
-    "href": "https://www.idealista.com/inmueble/110870247/",
-    "image": "/wp-content/uploads/2026/06/IMG-20260306-WA0005.jpg",
-    "alt": {
-      "es": "Vista de la propiedad anunciada",
-      "en": "View of the listed property",
-      "ca": "Vista de la propietat anunciada",
-      "fr": "Vue du bien annoncé"
-    }
-  },
-  {
     "id": "108958416",
     "href": "https://www.idealista.com/inmueble/108958416/",
-    "image": "/wp-content/uploads/2026/06/IMG_20260520_114038.jpg",
+    "image": "/wp-content/uploads/2026/12/casa-vall-d-alba.jpg",
     "alt": {
-      "es": "Cocina de la vivienda anunciada",
-      "en": "Kitchen of the listed home",
-      "ca": "Cuina de la vivenda anunciada",
-      "fr": "Cuisine du logement annoncé"
+      "es": "Cocina de la vivienda",
+      "en": "Kitchen of the house",
+      "ca": "Cuina de la vivenda",
+      "fr": "Cuisine du logement"
+    }
+  },
+  {
+    "id": "112195345",
+    "href": "https://www.idealista.com/inmueble/112195345/",
+    "image": "/wp-content/uploads/2026/12/nave-la-vall-duixo.jpg",
+    "alt": {
+      "es": "Interior diáfano de la nave, con la estructura de la cubierta",
+      "en": "Open interior of the warehouse, showing the roof structure",
+      "ca": "Interior diàfan de la nau, amb l’estructura de la coberta",
+      "fr": "Intérieur ouvert de l’entrepôt, avec la structure de la toiture"
+    }
+  },
+  {
+    "id": "112510039",
+    "href": "https://www.idealista.com/inmueble/112510039/",
+    "image": "/wp-content/uploads/2026/12/atico-1.jpg",
+    "alt": {
+      "es": "Oficina amueblada y en uso, con mesas y ordenadores",
+      "en": "Furnished office in use, with desks and computers",
+      "ca": "Oficina moblada i en ús, amb taules i ordinadors",
+      "fr": "Bureau meublé et occupé, avec tables et ordinateurs"
+    }
+  },
+  {
+    "id": "112558372",
+    "href": "https://www.idealista.com/inmueble/112558372/",
+    "image": "/wp-content/uploads/2026/12/atico-2.jpg",
+    "alt": {
+      "es": "Sala diáfana vacía con grandes ventanales y vistas al puerto",
+      "en": "Empty open-plan room with large windows and harbour views",
+      "ca": "Sala diàfana buida amb grans finestrals i vistes al port",
+      "fr": "Espace ouvert vide avec de grandes fenêtres et vue sur le port"
+    }
+  },
+  {
+    "id": "113169372",
+    "href": "https://www.idealista.com/inmueble/113169372/",
+    "image": "/wp-content/uploads/2026/12/casa-quartell.jpg",
+    "alt": {
+      "es": "Recibidor de la casa",
+      "en": "Entrance hall of the house",
+      "ca": "Rebedor de la casa",
+      "fr": "Entrée de la maison"
     }
   }
 ]
