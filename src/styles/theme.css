@@ -1318,7 +1318,9 @@ input[type="radio"] ~ label{
   pointer-events: none;
   opacity: 0;
   transform: translateY(6px);
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }
 .page.home .gallery .item .image:hover .listing-hint,
 .page.home .gallery .item .image:focus-within .listing-hint {
