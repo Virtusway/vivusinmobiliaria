@@ -1,22 +1,66 @@
 ---
 import { Image } from 'astro:assets';
-import listings from '../data/listings.json';
+import listingsData from '../data/listings.json';
 import type { Locale } from '../data/routes';
 import { sourceImage } from '../lib/images';
+
 interface Props { locale: Locale }
 const { locale } = Astro.props;
+
+type Listing = {
+  id: string;
+  href: string;
+  image: string;
+  type: string;
+  size: number;
+  locality: string;
+  price: number;
+  alt: Record<Locale, string>;
+};
+const listings = listingsData as Listing[];
+
 const copy = {
   es: { view: 'Ver propiedad en Idealista', previous: 'Ver propiedad anterior', next: 'Ver propiedad siguiente', all: 'Conoce todas las propiedades' },
   en: { view: 'View property on Idealista', previous: 'Previous property', next: 'Next property', all: 'Discover all the properties' },
   ca: { view: 'Veure propietat en Idealista', previous: 'Veure propietat anterior', next: 'Veure propietat següent', all: 'Coneix totes les propietats' },
   fr: { view: 'Voir le bien sur Idealista', previous: 'Bien précédent', next: 'Bien suivant', all: 'Découvrir tous les biens' },
 }[locale];
+
+const typeLabels: Record<string, Record<Locale, string>> = {
+  'casa-adosada': { es: 'Casa adosada', en: 'Terraced house', ca: 'Casa adossada', fr: 'Maison mitoyenne' },
+  nave: { es: 'Nave', en: 'Warehouse', ca: 'Nau', fr: 'Entrepôt' },
+  oficina: { es: 'Oficina', en: 'Office', ca: 'Oficina', fr: 'Bureau' },
+  'casa-pueblo': { es: 'Casa de pueblo', en: 'Village house', ca: 'Casa de poble', fr: 'Maison de village' },
+};
+
+const numberLocale = { es: 'es-ES', en: 'en-GB', ca: 'ca-ES', fr: 'fr-FR' }[locale];
+
+function priceOf(value: number) {
+  return new Intl.NumberFormat(numberLocale, {
+    style: 'currency',
+    currency: 'EUR',
+    maximumFractionDigits: 0,
+  }).format(value);
+}
+
+/** "Casa adosada de 146 m², en Vall d'Alba · 157.000 €" */
+function hintOf(listing: Listing) {
+  const type = typeLabels[listing.type]?.[locale] ?? listing.type;
+  const price = priceOf(listing.price);
+  const place = listing.locality;
+  const size = listing.size;
+  if (locale === 'en') return `${type}, ${size} m², in ${place} · ${price}`;
+  if (locale === 'ca') return `${type} de ${size} m², a ${place} · ${price}`;
+  if (locale === 'fr') return `${type} de ${size} m², à ${place} · ${price}`;
+  return `${type} de ${size} m², en ${place} · ${price}`;
+}
 ---
 <section class="section gallery"><div class="container-fluid">
   <div class="swiper">
     <div class="swiper-wrapper items">
       {listings.map((listing) => <div class="swiper-slide item"><div class="image">
-        <a href={listing.href} target="_blank" rel="noopener noreferrer" aria-label={`${copy.view}: ${listing.id}`}></a>
+        <a href={listing.href} target="_blank" rel="noopener noreferrer" aria-label={`${copy.view}: ${hintOf(listing)}`}></a>
+        <span class="listing-hint" aria-hidden="true">{hintOf(listing)}</span>
         <Image src={sourceImage(listing.image)} alt={listing.alt[locale]} class="img-fluid rounded" width={1280} widths={[320, 640, 960, 1280]} sizes="(min-width: 992px) 33vw, 100vw" format="webp" loading="eager" decoding="async" />
       </div></div>)}
     </div>

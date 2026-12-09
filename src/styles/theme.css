@@ -1302,6 +1302,35 @@ input[type="radio"] ~ label{
   left: 0;
   z-index: 2;
 }
+.page.home .gallery .item .listing-hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  padding: 34px 14px 12px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0));
+  color: #fff;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: left;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.page.home .gallery .item .image:hover .listing-hint,
+.page.home .gallery .item .image:focus-within .listing-hint {
+  opacity: 1;
+  transform: none;
+}
+@media (hover: none) {
+  .page.home .gallery .item .listing-hint {
+    opacity: 1;
+    transform: none;
+  }
+}
 .page.home .gallery .item img {
   aspect-ratio: 1 / 1;
   object-fit: cover;
